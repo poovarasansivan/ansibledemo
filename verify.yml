@@ -1,0 +1,11 @@
+- name: Verify inventory variable inheritance
+  hosts: all
+  gather_facts: false
+
+  tasks:
+    - name: Show variables
+      debug:
+        msg:
+          server_name: "{{ server_name }}"
+          port: "{{ port }}"
+          environment: "{{ environment }}"
